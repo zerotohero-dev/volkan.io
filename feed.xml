@@ -3,6 +3,9 @@
 <title>volkan.io</title><link>https://volkan.io/</link>
 <description>Posts, Thoughts and Projects by Volkan Özçelik.</description><language>en</language>
 <atom:link href="https://volkan.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>spiffe.io</title><link>https://volkan.io/projects/spiffe-io/</link><guid isPermaLink="true">https://volkan.io/projects/spiffe-io/</guid><pubDate>Fri, 01 Jan 2027 14:07:00 -0800</pubDate><description></description></item>
+<item><title>SPIKE Go SDK</title><link>https://volkan.io/projects/spike-go-sdk/</link><guid isPermaLink="true">https://volkan.io/projects/spike-go-sdk/</guid><pubDate>Fri, 01 Jan 2027 14:06:00 -0800</pubDate><description>&lt;p&gt;The Go SDK of &lt;a href=&quot;https://spike.ist&quot;&gt;SPIKE&lt;/a&gt;, that enables you to programmatically
+interact with it.&lt;/p&gt;</description></item>
 <item><title>blood: The AI-Friendly Programming Language</title><link>https://volkan.io/posts/blood-the-ai-friendly-programming-language/</link><guid isPermaLink="true">https://volkan.io/posts/blood-the-ai-friendly-programming-language/</guid><pubDate>Thu, 31 Dec 2026 19:19:00 -0800</pubDate><description>&lt;h2&gt;Blood&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&quot;https://blood-lang.org&quot;&gt;Blood&lt;/a&gt; is a programming language created by &lt;a href=&quot;https://github.com/anomalycohttps://github.com/anomalyco&quot;&gt;Anomaly&lt;/a&gt;, the team behind &lt;a href=&quot;https://opencode.ai&quot;&gt;OpenCode&lt;/a&gt;. It has roughly similar flavor to &lt;a href=&quot;https://rust-lang.org&quot;&gt;Rust&lt;/a&gt; and &lt;a href=&quot;https://ziglang.org&quot;&gt;Zig&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Blood compiles to native code and &lt;a href=&quot;https://webassembly.org&quot;&gt;WebAssembly&lt;/a&gt;; it can manage memory
