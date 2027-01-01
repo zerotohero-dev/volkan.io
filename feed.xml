@@ -35,7 +35,10 @@ for humans too: It&#39;s overall &lt;strong&gt;clearer&lt;/strong&gt;.&lt;/p&gt;
 designed for agentic development is genuinely interesting.&lt;/p&gt;
 &lt;p&gt;I&#39;m really excited to play with it.&lt;/p&gt;
 &lt;p&gt;I&#39;ll share more.&lt;/p&gt;</description></item>
-<item><title>ctx</title><link>https://volkan.io/projects/ctx/</link><guid isPermaLink="true">https://volkan.io/projects/ctx/</guid><pubDate>Thu, 31 Dec 2026 18:43:00 -0800</pubDate><description>&lt;p&gt;&lt;code&gt;ctx&lt;/code&gt; is a single-binary, local-first, convergent memory system for humans and machines.&lt;/p&gt;</description></item>
+<item><title>ctx</title><link>https://volkan.io/projects/ctx/</link><guid isPermaLink="true">https://volkan.io/projects/ctx/</guid><pubDate>Thu, 31 Dec 2026 18:43:00 -0800</pubDate><description>&lt;p&gt;&lt;code&gt;ctx&lt;/code&gt; is a single-binary, local-first, convergent memory system for humans and machines.&lt;/p&gt;
+&lt;p&gt;Although I don&#39;t actively contribute to the &lt;code&gt;ctx&lt;/code&gt; codebase, we discuss a lot
+of ideas with the core team, and I share my observations and thoughts
+&lt;a href=&quot;https://ctx.ist/blog&quot;&gt;on the &lt;code&gt;ctx&lt;/code&gt; blog&lt;/a&gt;, too.&lt;/p&gt;</description></item>
 <item><title>volkan.io</title><link>https://volkan.io/projects/volkan-io/</link><guid isPermaLink="true">https://volkan.io/projects/volkan-io/</guid><pubDate>Thu, 31 Dec 2026 18:38:00 -0800</pubDate><description>&lt;p&gt;This very website. The entire publishing pipeline is managed by
 &lt;a href=&quot;https://tosbik.io&quot;&gt;&lt;strong&gt;&lt;code&gt;tosbik&lt;/code&gt;&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;</description></item>
 <item><link>https://volkan.io/thoughts/2026-12-31-180445/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-180445/</guid><pubDate>Thu, 31 Dec 2026 18:04:45 -0800</pubDate><description>&lt;p&gt;&lt;a href=&quot;https://canirun.ai/&quot;&gt;&lt;strong&gt;Can I Run AI Locally&lt;/strong&gt;&lt;/a&gt; ranks the open models that
@@ -46,6 +49,10 @@ your machine can run reliably.&lt;/p&gt;</description></item>
 <item><title>SPIKE</title><link>https://volkan.io/projects/spike-keep-your-secrets-secret/</link><guid isPermaLink="true">https://volkan.io/projects/spike-keep-your-secrets-secret/</guid><pubDate>Thu, 31 Dec 2026 16:26:00 -0800</pubDate><description>&lt;h2&gt;SPIKE&lt;/h2&gt;
 &lt;p&gt;SPIKE (&lt;code&gt;*&lt;/code&gt;) helps DevOps, SREs, and SysAdmins manage secrets across distributed
 systems with confidence. Literally helps teams &lt;code&gt;#sleepmore&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;I&#39;ve created &lt;strong&gt;SPIKE&lt;/strong&gt; because there was a need for a
+&lt;a href=&quot;https://spiffe.io&quot;&gt;SPIFFE&lt;/a&gt;-native secrets management solution that didn&#39;t
+require a team of ten DevOps engineers to maintain: Simple, effective,
+has everything a secrets manager needs, and nothing it doesn&#39;t.&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;*&lt;/code&gt;: Secure Production Identity for Key Encryption&lt;/p&gt;</description></item>
 <item><link>https://volkan.io/thoughts/2026-12-31-105521/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-105521/</guid><pubDate>Thu, 31 Dec 2026 10:55:21 -0800</pubDate><description>&lt;p&gt;&lt;strong&gt;I have big plans :D&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://volkan.io/images/meme-big-plans-img-0736-79c9def7.jpg&quot; alt=&quot;I have big plans&quot; /&gt;&lt;/p&gt;</description></item>
