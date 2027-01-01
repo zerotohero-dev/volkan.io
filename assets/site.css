@@ -194,8 +194,9 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
   main:has(.portrait) .portrait { position: absolute; top: -6.5rem; left: 0; }
   /* One column, so the copyright line goes below the formula. */
   .last { display: block; }
-  .rights { text-align: left; }
-  .foot .rights { margin-top: .5rem; }
+  .foot .rights { margin-top: .5rem; text-align: left; }
+  /* A little smaller below 356 px, so the formula stays on one line at 320. Enlarged text still wraps. */
+  .recur { font-size: clamp(.875rem, 4.5vw, 1rem); }
   .foot .rights a { display: inline; padding-block: .9rem; } /* Large enough for a finger, and still a part of its sentence. */
   .foot li { margin: 0; }
   .foot .recent li { margin-bottom: .5rem; }
