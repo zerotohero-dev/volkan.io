@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>volkan.io</title><link>https://volkan.io/</link>
+<description>Posts, Thoughts and Projects by Volkan Özçelik.</description><language>en</language>
+<atom:link href="https://volkan.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><link>https://volkan.io/thoughts/2026-12-31-105521/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-105521/</guid><pubDate>Thu, 31 Dec 2026 10:55:21 -0800</pubDate><description>&lt;p&gt;&lt;strong&gt;I have big plans :D&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://volkan.io/images/meme-big-plans-img-0736-79c9def7.jpg&quot; alt=&quot;I have big plans&quot; /&gt;&lt;/p&gt;</description></item>
+<item><link>https://volkan.io/thoughts/2026-12-31-080154/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-080154/</guid><pubDate>Thu, 31 Dec 2026 08:01:54 -0800</pubDate><description>&lt;p&gt;The idea is n-fold:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;make sharing as seamless as it gets. I share, and it&#39;s published.&lt;/li&gt;
+&lt;li&gt;twitter, facebook, instosh all serve the benefit of others, this is a place where &amp;quot;I&amp;quot; share, what I share, when I share, anywhere.&lt;/li&gt;
+&lt;li&gt;It&#39;s a personal antisocial network.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It&#39;s a twist, and more people should twist in that direction.&lt;/p&gt;
+&lt;p&gt;Social media is a dead dumpster fire that makes you addicted and brain-dead, without you even realizing it.&lt;/p&gt;</description></item>
+<item><link>https://volkan.io/thoughts/2026-12-31-074030/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-074030/</guid><pubDate>Thu, 31 Dec 2026 07:40:30 -0800</pubDate><description>&lt;p&gt;I&#39;m doing something new and different with &lt;a href=&quot;https://volkan.io&quot;&gt;volkan.io&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;It may look like a good old blog, but it&#39;s different.&lt;/p&gt;
+&lt;p&gt;Will share more.&lt;/p&gt;</description></item>
+<item><link>https://volkan.io/thoughts/2026-12-30-223931/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-30-223931/</guid><pubDate>Wed, 30 Dec 2026 22:39:31 -0800</pubDate><description>&lt;p&gt;You tried something. It failed. You discovered an edge case. You reconsidered an abstraction. You went for a walk, realized you were being an idiot, came back and deleted 400 lines of code.&lt;/p&gt;
+&lt;p&gt;All of that accumulated into an intuition about the system.&lt;/p&gt;
+&lt;p&gt;With agentic development, you can acquire the resulting implementation without acquiring any of that intuition.&lt;/p&gt;
+&lt;p&gt;Apparently, we&#39;ve had the very same problem forty years ago:&lt;/p&gt;
+&lt;p&gt;Programming as Theory of Building »
+https://pages.cs.wisc.edu/~remzi/Naur.pdf&lt;/p&gt;</description></item>
+<item><title>Every Saga Has a Beginning</title><link>https://volkan.io/posts/how-a-save-becomes-a-page/</link><guid isPermaLink="true">https://volkan.io/posts/how-a-save-becomes-a-page/</guid><pubDate>Wed, 30 Dec 2026 09:00:00 -0800</pubDate><description>&lt;p&gt;Everything started with me &lt;strong&gt;yelling into the cloud&lt;/strong&gt; on LinkedIn.&lt;/p&gt;
+&lt;p&gt;Here&#39;s my LinkedIn post:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;I&#39;m cooking something new for &lt;a href=&quot;https://volkan.io/&quot;&gt;https://volkan.io/&lt;/a&gt; in &lt;code&gt;blood&lt;/code&gt;
+&lt;a href=&quot;https://blood-lang.org&quot;&gt;https://blood-lang.org&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;It has many facets, but the main motive is to declare my independence from
+the algorithmic chains of social media; thinking and sharing anywhere and
+everywhere as seamlessly as possible.&lt;/p&gt;
+&lt;p&gt;I don&#39;t need to tweet a thought, share a skeet on Bluesky, or post on
+LinkedIn, or even Medium.&lt;/p&gt;
+&lt;p&gt;I don&#39;t need to &amp;quot;optimize&amp;quot; my ideas to fit within the algorithm&#39;s envelope
+and cadence.&lt;/p&gt;
+&lt;p&gt;I just want them out.&lt;/p&gt;
+&lt;p&gt;Optimizing an article or a post for &amp;quot;&lt;em&gt;reach&lt;/em&gt;&amp;quot; so it sounds like an ad for a
+new shampoo brand is not you being you.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ego non sum ego, ergo non sum&lt;/strong&gt; (&lt;em&gt;I am not me; therefore, &amp;quot;I am not&amp;quot;&lt;/em&gt;).&lt;/p&gt;
+&lt;p&gt;^ That&#39;s the opposite of &amp;quot;cogito ergo sum&amp;quot;!&lt;/p&gt;
+&lt;p&gt;Social media (including LinkedIn) is mostly fake, stupid, fakely stupid,
+and stupidly fake.&lt;/p&gt;
+&lt;p&gt;I want my authenticity back.&lt;/p&gt;
+&lt;p&gt;And I honestly believe more should, too.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2&gt;What&#39;s Happening&lt;/h2&gt;
+&lt;p&gt;So, I&#39;ve started a tool to streamline my creation process.&lt;/p&gt;
+&lt;p&gt;Whatever I publish at &lt;a href=&quot;https://volkan.io&quot;&gt;volkan.io&lt;/a&gt; will be near-instantly
+live whenever I save it locally.&lt;/p&gt;
+&lt;p&gt;My articles and sources will be local, and the end result will be directly
+published to the web.&lt;/p&gt;
+&lt;p&gt;The idea is to be able to share everything, everywhere, with zero friction
+in a place that I control.&lt;/p&gt;
+&lt;p&gt;I&#39;ll share more, and more often.&lt;/p&gt;
+&lt;p&gt;And I&#39;ll also share the source code so anyone can use it and change it to
+their needs.&lt;/p&gt;
+&lt;p&gt;May the source be with you,&lt;/p&gt;
+&lt;p&gt;Volkan.&lt;/p&gt;</description></item>
+</channel></rss>

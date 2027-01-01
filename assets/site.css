@@ -1,0 +1,202 @@
+/* Date column and reading measure share a centered grid. */
+:root {
+  color-scheme: light;
+  --paper: #FFFEFB; --ink: #201515; --quiet: #5E584E; --line: #DCD8CD;
+  --link: #36342E; --hit: #201515; --on-hit: #FFFEFB; --accent: #FF9500; --on-accent: #121622;
+  --wash: #F6F4EE; --rim: #817A6D;
+  --text: system-ui, "Segoe UI", Arial, sans-serif;
+  --label: var(--text);
+  --mono: ui-monospace, "SF Mono", Menlo, "Cascadia Mono", Consolas, monospace;
+  --rail: 10.25rem; --edge: clamp(1rem, 4vw, 2rem);
+  --measure: 54rem;
+  --inset: inset 0 2px 5px #36220A12, 0 1px 0 white;
+  --under: #C5C0B1; --under-foot: #A29A8C; --soft: #ECEAE3; --knob: #FFFEFB; --cast: #20151559;
+}
+/* The sun and moon switch in the header. It needs no script, so it applies to the open page only. */
+@media screen {
+  :root:is(.night, :has(#dark:checked)) {
+    color-scheme: dark;
+    --paper: #121622; --ink: #EEF1F8; --quiet: #AEB6C9; --line: #2F374B;
+    --link: #DCE2F0; --hit: #EEF1F8; --on-hit: #121622;
+    --wash: #1A2030; --rim: #828BA3;
+    --inset: inset 0 2px 5px #0000006B, 0 1px 0 #FFFFFF0D;
+    --under: #6C7691; --under-foot: #6C7691; --soft: #262D40; --knob: #414B66; --cast: #0000008C;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-block: .75rem; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 1.0625rem/1.65 var(--text); overflow-wrap: anywhere;
+  min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; display: flex; flex-direction: column; }
+main:focus { outline: none; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+/* Links turn orange with dark letters, day and night. The outline and the buttons keep the --hit colors. */
+a:hover, a:focus-visible { background: var(--accent); color: var(--on-accent); text-decoration: none; }
+/* A little room around the highlight. A shadow takes no space, so no text moves, and every line of a wrapped link gets its own. */
+a { --room: .18em; box-decoration-break: clone; }
+/* Safari knows only the prefixed name, and it stops balancing lines where that is on. So titles go without it, and the bio is narrower there. */
+a:not(h1 a, h2 a, h3 a) { -webkit-box-decoration-break: clone; }
+@supports not (box-decoration-break: clone) { .foot p { --cap: 15rem; } }
+/* Less in running text, so a bracket next to a link stays readable. */
+:is(.prose, .said, .thought .body) a { --room: .11em; }
+a:not(.button, .name):is(:hover, :focus-visible) { box-shadow: calc(.05em - var(--room)) 0 0 .05em var(--accent), calc(var(--room) - .05em) 0 0 .05em var(--accent); }
+a:focus-visible, input:focus-visible, pre:focus-visible { outline: 3px solid var(--hit); outline-offset: 2px; }
+a:not(.button):focus-visible { outline-offset: calc(var(--room) + 2px); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; padding: .5rem 1rem; z-index: 1; }
+.note { font: .8125rem/1.5 var(--label); padding: .5rem var(--edge); border-bottom: 1px solid var(--line); margin: 0; }
+
+.top, .row, .groups { width: 100%; max-width: calc(var(--measure) + 2 * var(--edge)); margin-inline: auto; }
+.top, .row { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); padding: 0 var(--edge); }
+.top { padding-top: 1.85rem; align-items: center; }
+.name, .top nav, .meta, .label, .topics, .pager, .count { font: .875rem/1.6 var(--label); }
+/* Real padding here. The negative margin keeps the name in line with the dates below it. */
+.name { --room: 0px; width: fit-content; padding: .14em .36em; margin: -.14em -.36em; font-size: 1.45rem; font-weight: 780; line-height: 1.3; letter-spacing: -.035em; }
+/* The period is a round orange dot. The real period stays inside it, for copying and for readers without styles. */
+.dot { display: inline-block; overflow: hidden; width: .235em; height: .235em; margin: 0 .07em 0 .09em; border-radius: 50%; background: var(--accent); }
+.dot span { font-size: 0; }
+/* Turtle, then lightning, after the name. They take the color of the text in every state. Only the shell stays orange. */
+.name svg { width: auto; height: 1.12em; vertical-align: -.24em; fill: currentColor; }
+.name .turtle { margin-left: .3em; }
+/* On the orange highlight, a thin ring and a fine line behind keep the period and the shell visible. Neither takes any space. */
+.name:is(:hover, :focus-visible) .dot { box-shadow: 0 0 0 .055em currentColor; }
+.name:is(:hover, :focus-visible) .turtle path:first-child { stroke: currentColor; stroke-width: 1.1; stroke-linejoin: round; paint-order: stroke; }
+.name .bolt { height: .98em; margin-left: .06em; vertical-align: -.17em; }
+/* Sun on the left, moon on the right. The raised knob sits under the active one. */
+.top { grid-template-columns: var(--rail) minmax(0, 1fr) auto; }
+.mode { position: relative; display: grid; align-items: center; min-height: 44px; margin: -.45rem 0 -.45rem clamp(.9rem, 2.8vw, 2rem); cursor: pointer; }
+.mode input { appearance: none; width: 3.25rem; height: 1.75rem; margin: 0; cursor: pointer;
+  background: var(--wash); border: 1px solid var(--rim); border-radius: 1rem; box-shadow: var(--inset); }
+.mode input::before { content: ""; display: block; width: 1.375rem; height: 1.375rem; margin: calc(.1875rem - 1px); border-radius: 50%;
+  background: var(--knob); box-shadow: 0 1px 3px var(--cast), 0 0 0 1px var(--line); }
+.mode input:checked::before { margin-left: calc(1.6875rem - 1px); }
+.mode svg { position: absolute; top: calc(50% - .5rem); width: 1rem; height: 1rem; pointer-events: none; fill: none; stroke: var(--quiet); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.mode .sun { left: .375rem; }
+.mode .moon { right: .375rem; }
+.mode input:not(:checked) ~ .sun, .mode input:checked ~ .moon { stroke: var(--ink); }
+@supports not selector(:has(*)) { .mode { display: none; } }
+.top nav { font-size: .975rem; font-weight: 560; }
+.meta { padding-right: 1.25rem; font-variant-numeric: tabular-nums; }
+.meta time { font-weight: 600; }
+.name:not(:hover, :focus-visible), .top nav a:not(:hover, :focus-visible) { color: var(--ink); text-decoration: none; }
+/* The weight stays the same under the pointer and in focus, so nothing moves. The same goes for the footer. */
+.top nav [aria-current], .foot [aria-current] { font-weight: 700; }
+.top nav [aria-current]:not(:hover, :focus-visible) { text-decoration: underline 3px var(--accent); }
+.top ul, .stream, .foot ul, .foot ol, .topics { list-style: none; margin: 0; padding: 0; }
+.top ul { display: flex; flex-wrap: wrap; gap: .25rem clamp(.9rem, 2.8vw, 2rem); justify-content: flex-end; }
+.body { min-width: 0; padding: 0 0 2.15rem; }
+.fill { flex: 1; }
+.meta time, .kind { display: block; }
+.meta time, .kind a { white-space: nowrap; }
+/* A long status wraps. The margin lets it use the space before the line, so "Project, Finished" still fits. */
+.kind { color: var(--quiet); margin-right: -1rem; }
+
+h1, h2, h3 { text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 1.2rem + 2.4vw, 2.75rem); line-height: 1.14; letter-spacing: -.015em; margin: 0; }
+.lead > * { padding-top: 2.65rem; }
+.wide h1 { max-width: 33ch; font-size: clamp(1.45rem, 1.1rem + 1.25vw, 2.15rem); line-height: 1.19; letter-spacing: -.02em; font-weight: 660; }
+.wide .body { margin-bottom: 1.7rem; padding-bottom: 1.7rem; border-bottom: 1px solid var(--line); }
+.wide .meta { position: relative; }
+.wide .meta::after { content: ""; position: absolute; left: 0; bottom: 0; width: 2rem; height: .2rem; background: var(--accent); }
+.lead h1 + p { margin: 1rem 0 0; max-width: 38rem; }
+h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
+.year { margin: 0; font: 700 1.625rem/1.2 var(--label); }
+
+/* Three voices. */
+.stream :is(h2, h3) { margin: 0 0 .4rem; }
+.stream :is(h2, h3) a:not(:hover, :focus-visible) { color: var(--ink); text-decoration-color: var(--under); text-decoration-thickness: 2px; }
+.post :is(h2, h3) { font-size: 1.625rem; line-height: 1.22; letter-spacing: -.02em; margin-top: -.15rem; }
+.project :is(h2, h3) { font: 700 1.0625rem/1.5 var(--label); }
+.stream p { margin: 0; }
+.thought .body > p { font-size: 1.1875rem; line-height: 1.55; margin-top: -.1rem; }
+.topics { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: .5rem; }
+.count { color: var(--quiet); }
+
+/* Article text. */
+.prose > * { margin: 0 0 1.25rem; }
+/* The width and height attributes hold the photo's real size, so its space is reserved. */
+.portrait { position: absolute; top: .3rem; left: calc(-1 * var(--rail)); width: 8.5rem; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.prose { position: relative; }
+.prose h2 { font-size: 1.375rem; line-height: 1.3; margin: 2.25rem 0 .75rem; }
+.prose .said { font-size: clamp(1.375rem, 1.2rem + .9vw, 1.75rem); line-height: 1.4; }
+.prose blockquote { margin-inline: 0; padding-left: 1.25rem; border-left: 4px solid var(--link); }
+.prose code, .prose pre { font-family: var(--mono); font-size: .875em; }
+.prose pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); line-height: 1.5; }
+.prose pre code { font-size: 1em; }
+/* Pictures in Thoughts and Posts: never wider than the text, never taller than the window. */
+.body img:not(.portrait) { display: block; max-width: 100%; max-height: 90vh; width: auto; height: auto; border-radius: .5rem; }
+.pager { display: flex; flex-wrap: wrap; gap: .25rem 2rem; }
+
+.search label { display: block; font: 700 .875rem/1.6 var(--label); margin-top: 1.5rem; }
+.search input { width: 100%; min-height: 48px; padding: .5rem .75rem; font: inherit; color: var(--ink);
+  background: var(--wash); border: 1px solid var(--rim); border-radius: .7rem; box-shadow: var(--inset); appearance: none; }
+.search [role=status] { font: .875rem/1.6 var(--label); min-height: 1.6em; margin: .5rem 0 0; }
+[hidden] { display: none !important; }
+
+.foot { background: var(--wash); color: var(--ink); border-top: 1px solid var(--line); font-size: 1rem; line-height: 1.5; }
+.groups { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.6fr) auto auto;
+  gap: 2rem 2.5rem; padding: 2.5rem var(--edge) 3rem; }
+.foot h2 { font: 700 .875rem/1.6 var(--label); margin: 0 0 .5rem; }
+/* Wide enough for the bio on two lines, bold or not, and never on one. Longer text simply takes more lines. */
+.foot p { margin: 0; max-width: var(--cap, 17rem); text-wrap: balance; }
+.foot a { text-decoration-color: var(--under-foot); overflow-wrap: anywhere; }
+.foot [aria-current]:not(:hover, :focus-visible) { color: var(--ink); }
+.foot li { margin-bottom: .4rem; }
+/* The last line of the footer is the Y combinator. The turtle stands for λ and the lightning for f. It reuses the drawings in the header. */
+.recur { grid-column: 1 / -1; font: 1rem/1.75 var(--label); color: var(--quiet); }
+.recur span { white-space: nowrap; }
+.recur svg { width: auto; height: 1.35em; vertical-align: -.33em; fill: currentColor; }
+.recur .turtle { margin-inline: .12em .06em; }
+.recur .bolt { margin-inline: -.16em; }
+.when { display: block; font: .8125rem/1.5 var(--label); color: var(--quiet); }
+
+@media (max-width: 62rem) { .groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) {
+  .row { display: block; }
+  .top { grid-template-columns: minmax(0, 1fr) auto; padding-top: .65rem; }
+  .top nav { grid-column: 1 / -1; }
+  .mode { grid-area: 1 / 2; }
+  .top nav { font-size: clamp(.8125rem, 3.8vw, .975rem); }
+  .wide .body { padding-bottom: 1.5rem; margin-bottom: 0; border-bottom: 0; }
+  .lead.wide .body { padding-top: 1.25rem; }
+  .top ul { justify-content: space-between; padding-left: 0; gap: 0 .45rem; }
+  .body { border-left: 0; padding-left: 0; }
+  .lead > * { padding-top: 2rem; }
+  .lead .meta:not(:empty) + .body { padding-top: 0; }
+  .name { padding-block: 0; margin-block: 0; }
+  .name, .top nav a, .kind a, .topics a, .pager a, .foot li a, .foot p a { display: inline-flex; align-items: center; min-height: 44px; }
+  .stream :is(h2, h3) a { display: inline-block; padding-block: .5rem; min-height: 44px; }
+  .stream :is(h2, h3) { margin: -.5rem 0 0; }
+  .meta { flex-wrap: wrap; padding-right: 0; border-top: 1px solid var(--line); display: flex; align-items: center; min-height: 44px; }
+  .lead .meta { border-top: 0; }
+  .meta:empty { display: none; }
+  .meta time { padding-right: 1.25rem; }
+  .kind { margin-right: 0; }
+  .project .meta { padding-block: .6rem; } /* keeps a second line clear of the title link */
+  .groups { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  /* The portrait gets its own space above the text, or moves beside the heading where the browser can find it. */
+  .portrait { position: static; width: 5rem; }
+  main:has(.portrait) .lead .body { display: flex; align-items: center; min-height: 8rem; padding: 1.5rem 0 1.5rem 6.25rem; }
+  main:has(.portrait) .portrait { position: absolute; top: -6.5rem; left: 0; }
+  .foot li { margin: 0; }
+  .foot .recent li { margin-bottom: .5rem; }
+}
+@media print { .top nav, .mode, .note, .foot, .skip { display: none; } body { background: #fff; color: #000; } }
+
+/* Added for the editor trial: a Thought written in Markdown can hold several paragraphs or a list. */
+.thought .body > :is(p, ul, ol, blockquote, pre, h3) + * { margin-top: .75rem; }
+.thought .body > :is(ul, ol, blockquote):not(.topics) { font-size: 1.1875rem; line-height: 1.55; }
+.thought .body > :is(ul, ol):not(.topics) { margin-bottom: 0; padding-left: 1.5rem; }
+.thought .body > ul:not(.topics) { list-style: disc; }
+.thought blockquote { margin: 0; padding-left: 1.25rem; border-left: 4px solid var(--link); }
+.thought :is(pre, code) { font-family: var(--mono); font-size: .875em; }
+.thought pre { margin: 0; overflow-x: auto; padding: 1rem; border: 1px solid var(--line); line-height: 1.5; }
+.thought pre code { font-size: 1em; }
+.said > * { margin: 0 0 1rem; }
+.said > :last-child { margin-bottom: 0; }
+.local { background: var(--wash); color: var(--quiet); text-align: center; margin: 0;
+  border-bottom: 1px solid var(--soft); font: .8125rem/1.5 var(--label); padding: .45rem var(--edge); }
+.local strong { color: var(--ink); }
+.local .back { margin-right: .75rem; font-weight: 700; }
