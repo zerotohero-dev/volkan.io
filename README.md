@@ -11,8 +11,7 @@
 This repository is where the pages of [volkan.io](https://volkan.io/) is
 published. You won't find any source code here.
 
-I use [**tosbik**](https://tosbik.io) in [volkan.io](https://volkan.io) to
-share my ideas at the speed of thought.
+[volkan.io](https://volkan.io) is powered by [**tosbik**](https://tosbik.io).
 
 ## License
 
