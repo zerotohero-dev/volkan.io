@@ -3,6 +3,50 @@
 <title>volkan.io</title><link>https://volkan.io/</link>
 <description>Posts, Thoughts and Projects by Volkan Özçelik.</description><language>en</language>
 <atom:link href="https://volkan.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>blood: The AI-Friendly Programming Language</title><link>https://volkan.io/posts/blood-the-ai-friendly-programming-language/</link><guid isPermaLink="true">https://volkan.io/posts/blood-the-ai-friendly-programming-language/</guid><pubDate>Thu, 31 Dec 2026 19:19:00 -0800</pubDate><description>&lt;h2&gt;Blood&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://blood-lang.org&quot;&gt;Blood&lt;/a&gt; is a programming language created by &lt;a href=&quot;https://github.com/anomalycohttps://github.com/anomalyco&quot;&gt;Anomaly&lt;/a&gt;, the team behind &lt;a href=&quot;https://opencode.ai&quot;&gt;OpenCode&lt;/a&gt;. It has roughly similar flavor to &lt;a href=&quot;https://rust-lang.org&quot;&gt;Rust&lt;/a&gt; and &lt;a href=&quot;https://ziglang.org&quot;&gt;Zig&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Blood compiles to native code and &lt;a href=&quot;https://webassembly.org&quot;&gt;WebAssembly&lt;/a&gt;; it can manage memory
+&lt;strong&gt;without a garbage collector&lt;/strong&gt;, which is a biggie when you want real time,
+responsive, and performant apps.&lt;/p&gt;
+&lt;p&gt;Blood&#39;s compiler is also written in Blood.&lt;/p&gt;
+&lt;h2&gt;Why the Hype&lt;/h2&gt;
+&lt;p&gt;One thing Blood does differently is making assumptions explicit and enforceable.&lt;/p&gt;
+&lt;p&gt;So this&lt;/p&gt;
+&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-rust&quot;&gt;type Month = u8 where self &amp;gt;= 1 &amp;amp;&amp;amp; self &amp;lt;= 12
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;becomes this:&lt;/p&gt;
+&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-rust&quot;&gt;fn save_note(path: str, body: [u8]) -&amp;gt; u64
+    needs { std.sys.Fs, std.sys.Clock }
+    fails { std.sys.IoError }
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;which is immediately useful both for the agent traversing the code and also
+the compiler validating the code.&lt;/p&gt;
+&lt;p&gt;You immediately know what external dependencies the function has and how it can
+fail. The compiler &lt;strong&gt;enforces&lt;/strong&gt; those declarations. Additionally, since the agent
+also sees the dependencies, it can substitute a simulated filesystem and a
+fake clock to test failure scenarios deterministically.&lt;/p&gt;
+&lt;p&gt;So, how to test the function is clear the moment you create it.&lt;/p&gt;
+&lt;p&gt;Thanks to AI, the code and the documentation are becoming more and more opaque.
+The agents are creating their own idioms, semantics, and lingo in the entities
+and in the codebase. So, introducing the information that the agents would
+otherwise bury in hard-to-decipher comments makes the code easier to understand
+for humans too: It&#39;s overall &lt;strong&gt;clearer&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Putting &lt;strong&gt;packaging refinement types, typed effects, incremental compilation, dependency injection, and property-based testing&lt;/strong&gt; into a coherent language
+designed for agentic development is genuinely interesting.&lt;/p&gt;
+&lt;p&gt;I&#39;m really excited to play with it.&lt;/p&gt;
+&lt;p&gt;I&#39;ll share more.&lt;/p&gt;</description></item>
+<item><title>ctx</title><link>https://volkan.io/projects/ctx/</link><guid isPermaLink="true">https://volkan.io/projects/ctx/</guid><pubDate>Thu, 31 Dec 2026 18:43:00 -0800</pubDate><description>&lt;p&gt;&lt;code&gt;ctx&lt;/code&gt; is a single-binary, local-first, convergent memory system for humans and machines.&lt;/p&gt;</description></item>
+<item><title>volkan.io</title><link>https://volkan.io/projects/volkan-io/</link><guid isPermaLink="true">https://volkan.io/projects/volkan-io/</guid><pubDate>Thu, 31 Dec 2026 18:38:00 -0800</pubDate><description>&lt;p&gt;This very website. The entire publishing pipeline is managed by
+&lt;a href=&quot;https://tosbik.io&quot;&gt;&lt;strong&gt;&lt;code&gt;tosbik&lt;/code&gt;&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;</description></item>
+<item><link>https://volkan.io/thoughts/2026-12-31-180445/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-180445/</guid><pubDate>Thu, 31 Dec 2026 18:04:45 -0800</pubDate><description>&lt;p&gt;&lt;a href=&quot;https://canirun.ai/&quot;&gt;&lt;strong&gt;Can I Run AI Locally&lt;/strong&gt;&lt;/a&gt; ranks the open models that
+your machine can run reliably.&lt;/p&gt;</description></item>
+<item><link>https://volkan.io/thoughts/2026-12-31-180229/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-180229/</guid><pubDate>Thu, 31 Dec 2026 18:02:29 -0800</pubDate><description>&lt;p&gt;Creating content is easier than ever.&lt;/p&gt;
+&lt;p&gt;So, what you create, the quality, and the &amp;quot;&lt;strong&gt;human nature&lt;/strong&gt;&amp;quot; of what you create matter more than ever.&lt;/p&gt;
+&lt;p&gt;Find your humanity.&lt;/p&gt;</description></item>
+<item><title>SPIKE</title><link>https://volkan.io/projects/spike-keep-your-secrets-secret/</link><guid isPermaLink="true">https://volkan.io/projects/spike-keep-your-secrets-secret/</guid><pubDate>Thu, 31 Dec 2026 16:26:00 -0800</pubDate><description>&lt;h2&gt;SPIKE&lt;/h2&gt;
+&lt;p&gt;SPIKE (&lt;code&gt;*&lt;/code&gt;) helps DevOps, SREs, and SysAdmins manage secrets across distributed
+systems with confidence. Literally helps teams &lt;code&gt;#sleepmore&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;*&lt;/code&gt;: Secure Production Identity for Key Encryption&lt;/p&gt;</description></item>
 <item><link>https://volkan.io/thoughts/2026-12-31-105521/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-105521/</guid><pubDate>Thu, 31 Dec 2026 10:55:21 -0800</pubDate><description>&lt;p&gt;&lt;strong&gt;I have big plans :D&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://volkan.io/images/meme-big-plans-img-0736-79c9def7.jpg&quot; alt=&quot;I have big plans&quot; /&gt;&lt;/p&gt;</description></item>
 <item><link>https://volkan.io/thoughts/2026-12-31-080154/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-080154/</guid><pubDate>Thu, 31 Dec 2026 08:01:54 -0800</pubDate><description>&lt;p&gt;The idea is n-fold:&lt;/p&gt;

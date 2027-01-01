@@ -43,7 +43,7 @@ a:not(h1 a, h2 a, h3 a) { -webkit-box-decoration-break: clone; }
 a:not(.button, .name):is(:hover, :focus-visible) { box-shadow: calc(.05em - var(--room)) 0 0 .05em var(--accent), calc(var(--room) - .05em) 0 0 .05em var(--accent); }
 a:focus-visible, input:focus-visible, pre:focus-visible { outline: 3px solid var(--hit); outline-offset: 2px; }
 a:not(.button):focus-visible { outline-offset: calc(var(--room) + 2px); }
-.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; -webkit-user-select: none; user-select: none; } /* What nobody sees is not copied either. */
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; padding: .5rem 1rem; z-index: 1; }
 .note { font: .8125rem/1.5 var(--label); padding: .5rem var(--edge); border-bottom: 1px solid var(--line); margin: 0; }
@@ -110,6 +110,11 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .post :is(h2, h3) { font-size: 1.625rem; line-height: 1.22; letter-spacing: -.02em; margin-top: -.15rem; }
 .project :is(h2, h3) { font: 700 1.0625rem/1.5 var(--label); }
 .stream p { margin: 0; }
+/* A thin rule over the date and the text holds each entry together. On a narrow screen, the line above the date does this. */
+@media (min-width: 40.01rem) {
+  .stream:not(.listing) > .row + .row > * { border-top: 1px solid var(--line); padding-top: 1.9rem; }
+  .stream:not(.listing) > .row > .meta { padding-bottom: 1.9rem; } /* A text of one line is shorter than its date. */
+}
 .thought .body > p { font-size: 1.1875rem; line-height: 1.55; margin-top: -.1rem; }
 .topics { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: .5rem; }
 .count { color: var(--quiet); }
@@ -150,8 +155,11 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .recur svg { width: auto; height: 1.35em; vertical-align: -.33em; fill: currentColor; }
 .recur .turtle { margin-inline: .12em .06em; }
 .recur .bolt { margin-inline: -.16em; }
+/* Small and last. Without text, the line is not there at all. */
+.foot .rights { grid-column: 1 / -1; max-width: none; margin-top: -1.25rem; font: .875rem/1.6 var(--label); color: var(--quiet); text-wrap: pretty; }
 .when { display: block; font: .8125rem/1.5 var(--label); color: var(--quiet); }
 
+@media (min-width: 62.01rem) { .groups:not(:has(#foot-elsewhere)) { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.6fr) auto; } }
 @media (max-width: 62rem) { .groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 40rem) {
   .row { display: block; }
@@ -162,6 +170,7 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
   .wide .body { padding-bottom: 1.5rem; margin-bottom: 0; border-bottom: 0; }
   .lead.wide .body { padding-top: 1.25rem; }
   .top ul { justify-content: space-between; padding-left: 0; gap: 0 .45rem; }
+  .top ul:has(> :nth-child(6)) { justify-content: flex-start; gap: 0 clamp(.8rem, 4.4vw, 1.4rem); } /* With pages of your own, a second row starts at the left too. */
   .body { border-left: 0; padding-left: 0; }
   .lead > * { padding-top: 2rem; }
   .lead .meta:not(:empty) + .body { padding-top: 0; }
