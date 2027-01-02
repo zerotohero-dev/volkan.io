@@ -19,7 +19,7 @@ the relation through the Cloudflare Pages console:&lt;/p&gt;
 &lt;tr&gt;&lt;td&gt;https://www.myproject.io&lt;/td&gt;&lt;td&gt;&lt;code&gt;HTTP 522&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;&lt;/div&gt;
-&lt;p&gt;&lt;a href=&quot;cloudflare-kb&quot;&gt;Cloudflare explicitly documents this exact 522 scenario&lt;/a&gt;
+&lt;p&gt;&lt;a href=&quot;https://developers.cloudflare.com/pages/configuration/custom-domains&quot;&gt;Cloudflare explicitly documents this exact 522 scenario&lt;/a&gt;
 when CNAME records are created manually without associating the domains with the Pages project.&lt;/p&gt;
 &lt;h2&gt;The Fix&lt;/h2&gt;
 &lt;ol&gt;
