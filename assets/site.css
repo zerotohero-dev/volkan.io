@@ -3,7 +3,7 @@
   color-scheme: light;
   --paper: #FFFEFB; --ink: #201515; --quiet: #5E584E; --line: #DCD8CD;
   --link: #36342E; --hit: #201515; --on-hit: #FFFEFB; --accent: #FF9500; --on-accent: #121622;
-  --wash: #F6F4EE; --rim: #817A6D;
+  --wash: #F6F4EE; --rim: #817A6D; --code-line: #DFDFDF; --code-edge: #CCCCCC;
   --text: system-ui, "Segoe UI", Arial, sans-serif;
   --label: var(--text);
   --mono: ui-monospace, "SF Mono", Menlo, "Cascadia Mono", Consolas, monospace;
@@ -18,7 +18,7 @@
     color-scheme: dark;
     --paper: #121622; --ink: #EEF1F8; --quiet: #AEB6C9; --line: #2F374B;
     --link: #DCE2F0; --hit: #EEF1F8; --on-hit: #121622;
-    --wash: #1A2030; --rim: #828BA3;
+    --wash: #1A2030; --rim: #828BA3; --code-line: #2F374B; --code-edge: #4A5573;
     --inset: inset 0 2px 5px #0000006B, 0 1px 0 #FFFFFF0D;
     --under: #6C7691; --under-foot: #6C7691; --soft: #262D40; --knob: #414B66; --cast: #0000008C;
   }
@@ -129,7 +129,7 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .prose .said { font-size: clamp(1.375rem, 1.2rem + .9vw, 1.75rem); line-height: 1.4; }
 .prose blockquote { margin-inline: 0; padding-left: 1.25rem; border-left: 4px solid var(--link); }
 .prose code, .prose pre { font-family: var(--mono); font-size: .875em; }
-.prose pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); line-height: 1.5; }
+.prose pre { overflow-x: auto; padding: 1rem; background: var(--wash); border: 1px solid var(--code-line); border-bottom-color: var(--code-edge); border-radius: 4px; line-height: 1.5; }
 .prose pre code { font-size: 1em; }
 /* A table from Markdown. One that is too wide scrolls in its own box, also with the keyboard. The box is a little wider than the text, so it cuts nothing off a link under the pointer. */
 .table { overflow-x: auto; overflow-wrap: break-word; margin-inline: -.25rem; padding-inline: .25rem; }

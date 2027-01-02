@@ -3,6 +3,13 @@
 <title>volkan.io</title><link>https://volkan.io/</link>
 <description>Posts, Thoughts and Projects by Volkan Özçelik.</description><language>en</language>
 <atom:link href="https://volkan.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><link>https://volkan.io/thoughts/2027-01-02-001454/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-02-001454/</guid><pubDate>Sat, 02 Jan 2027 00:14:54 -0800</pubDate><category>AI development</category><category>productivity</category><category>Tailscale</category><description>&lt;p&gt;&lt;a href=&quot;https://tailscale.com&quot;&gt;&lt;strong&gt;Tailscale&lt;/strong&gt;&lt;/a&gt; creates a secure shared network across
+multiple devices; I can drag and drop files as if they are on my local network,
+and I can &lt;code&gt;ssh&lt;/code&gt; into my desktop from my mobile phone and check how my agents
+are doing.&lt;/p&gt;
+&lt;p&gt;It&#39;s amazing how they&#39;ve made this experience so smooth, which would have taken
+days, if not weeks, to set up manually.&lt;/p&gt;
+&lt;p&gt;It&#39;s secure, reliable, convenient, fast, and &amp;quot;&lt;em&gt;just works&lt;/em&gt;&amp;quot;.&lt;/p&gt;</description></item>
 <item><link>https://volkan.io/thoughts/2027-01-01-203442/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-203442/</guid><pubDate>Fri, 01 Jan 2027 20:34:42 -0800</pubDate><category>prompts</category><description>&lt;p&gt;&amp;quot;&lt;em&gt;Take a look at the open PRs and tell me which ones are obvious wins.&lt;/em&gt;&amp;quot;&lt;/p&gt;
 &lt;p&gt;☝️ This saves a lot of time, especially when you are managing an open source
 project that has a lot of incoming pull requests and issues.&lt;/p&gt;</description></item>
