@@ -3,10 +3,13 @@
 <title>volkan.io</title><link>https://volkan.io/</link>
 <description>Posts, Thoughts and Projects by Volkan Özçelik.</description><language>en</language>
 <atom:link href="https://volkan.io/feed.xml" rel="self" type="application/rss+xml"/>
-<item><link>https://volkan.io/thoughts/2027-01-01-201459/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-201459/</guid><pubDate>Fri, 01 Jan 2027 20:14:59 -0800</pubDate><description>&lt;p&gt;If you are not selling something, satisfying an algorithm, or hoarding attention,
+<item><link>https://volkan.io/thoughts/2027-01-01-203442/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-203442/</guid><pubDate>Fri, 01 Jan 2027 20:34:42 -0800</pubDate><category>prompts</category><description>&lt;p&gt;&amp;quot;&lt;em&gt;Take a look at the open PRs and tell me which ones are obvious wins.&lt;/em&gt;&amp;quot;&lt;/p&gt;
+&lt;p&gt;☝️ This saves a lot of time, especially when you are managing an open source
+project that has a lot of incoming pull requests and issues.&lt;/p&gt;</description></item>
+<item><link>https://volkan.io/thoughts/2027-01-01-201459/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-201459/</guid><pubDate>Fri, 01 Jan 2027 20:14:59 -0800</pubDate><category>hot takes</category><description>&lt;p&gt;If you are not selling something, satisfying an algorithm, or hoarding attention,
 you can convey ideas with fewer words.&lt;/p&gt;
 &lt;p&gt;You can tell &lt;strong&gt;less&lt;/strong&gt;, and it will be &lt;strong&gt;more&lt;/strong&gt;.&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2027-01-01-184841/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-184841/</guid><pubDate>Fri, 01 Jan 2027 18:48:41 -0800</pubDate><description>&lt;h3&gt;No AI Fridays&lt;/h3&gt;
+<item><link>https://volkan.io/thoughts/2027-01-01-184841/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-184841/</guid><pubDate>Fri, 01 Jan 2027 18:48:41 -0800</pubDate><category>productivity</category><description>&lt;h3&gt;No AI Fridays&lt;/h3&gt;
 &lt;p&gt;Since AI compounds my throughput and efficiency, I can afford to have a day
 without AI. That day will be every &lt;strong&gt;Friday&lt;/strong&gt;:&lt;/p&gt;
 &lt;p&gt;On Fridays:&lt;/p&gt;
@@ -19,7 +22,7 @@ spoonfeed me.&lt;/li&gt;
 &lt;p&gt;I believe that&#39;s actually useful to &lt;strong&gt;maintain&lt;/strong&gt; my &amp;quot;&lt;em&gt;critical thinking&lt;/em&gt;&amp;quot; skills,
 so I can better collaborate with AI.&lt;/p&gt;
 &lt;p&gt;At least that&#39;s the plan &lt;strong&gt;:)&lt;/strong&gt;.&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2027-01-01-173341/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-173341/</guid><pubDate>Fri, 01 Jan 2027 17:33:41 -0800</pubDate><description>&lt;h3&gt;MacZones: Window Management Perfection 🤌&lt;/h3&gt;
+<item><link>https://volkan.io/thoughts/2027-01-01-173341/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-173341/</guid><pubDate>Fri, 01 Jan 2027 17:33:41 -0800</pubDate><category>apps</category><category>productivity</category><description>&lt;h3&gt;MacZones: Window Management Perfection 🤌&lt;/h3&gt;
 &lt;p&gt;I&#39;ve tried a lot of Desktop Window Managers so far, including
 &lt;a href=&quot;https://github.com/asmvik/yabai&quot;&gt;yabai&lt;/a&gt;, which is great. But I needed something
 that felt similar to Windows&#39; &lt;a href=&quot;https://learn.microsoft.com/en-us/windows/powertoys/fancyzones&quot;&gt;&lt;strong&gt;FancyZones&lt;/strong&gt;&lt;/a&gt;, so I won&#39;t switch mental models while switching
@@ -30,7 +33,7 @@ streams and jobs at any given time, so social media, emails, and any field resea
 is often delegated to the Windows machine.&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://maczones.app&quot;&gt;&lt;strong&gt;Maczones&lt;/strong&gt;&lt;/a&gt; works flawlessly, is dead easy to configure,
 doesn&#39;t require me to learn any keyboard kung fu, and it &amp;quot;&lt;em&gt;just works&lt;/em&gt;&amp;quot;.&lt;/p&gt;</description></item>
-<item><title>Cloudflare HTTP 522 With CNAME Records</title><link>https://volkan.io/posts/cloudflare-http-522-with-cname-records/</link><guid isPermaLink="true">https://volkan.io/posts/cloudflare-http-522-with-cname-records/</guid><pubDate>Fri, 01 Jan 2027 15:14:00 -0800</pubDate><description>&lt;h2&gt;The Issue&lt;/h2&gt;
+<item><title>Cloudflare HTTP 522 With CNAME Records</title><link>https://volkan.io/posts/cloudflare-http-522-with-cname-records/</link><guid isPermaLink="true">https://volkan.io/posts/cloudflare-http-522-with-cname-records/</guid><pubDate>Fri, 01 Jan 2027 15:14:00 -0800</pubDate><category>Cloudflare</category><category>devops</category><description>&lt;h2&gt;The Issue&lt;/h2&gt;
 &lt;p&gt;When setting up your DNS records with Cloudflare Pages, &lt;strong&gt;Cloudflare Pages
 needs to know that it should serve your custom domains&lt;/strong&gt;
 even when Cloudflare itself manages your DNS.&lt;/p&gt;
@@ -69,15 +72,15 @@ of fixing the UX.&lt;/p&gt;
 custom domain configuration tells Cloudflare Pages which project should
 handle the incoming HTTP &lt;code&gt;Host&lt;/code&gt; header.&lt;/p&gt;
 &lt;p&gt;You need both of those for the traffic to reach your pages.&lt;/p&gt;</description></item>
-<item><title>tosbik</title><link>https://volkan.io/projects/tosbik/</link><guid isPermaLink="true">https://volkan.io/projects/tosbik/</guid><pubDate>Fri, 01 Jan 2027 14:22:00 -0800</pubDate><description>&lt;p&gt;Nice things are brewing there. &lt;a href=&quot;https://tosbik.io&quot;&gt;&lt;code&gt;tosbik&lt;/code&gt;&lt;/a&gt; is the engine
+<item><title>tosbik</title><link>https://volkan.io/projects/tosbik/</link><guid isPermaLink="true">https://volkan.io/projects/tosbik/</guid><pubDate>Fri, 01 Jan 2027 14:22:00 -0800</pubDate><category>tosbik</category><description>&lt;p&gt;Nice things are brewing there. &lt;a href=&quot;https://tosbik.io&quot;&gt;&lt;code&gt;tosbik&lt;/code&gt;&lt;/a&gt; is the engine
 behind &lt;a href=&quot;https://volkan.io&quot;&gt;volkan.io&lt;/a&gt;. Stay tuned.&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2027-01-01-142148/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-142148/</guid><pubDate>Fri, 01 Jan 2027 14:21:48 -0800</pubDate><description>&lt;p&gt;When code generation becomes cheap, the value of a programming language
+<item><link>https://volkan.io/thoughts/2027-01-01-142148/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-142148/</guid><pubDate>Fri, 01 Jan 2027 14:21:48 -0800</pubDate><category>hot takes</category><description>&lt;p&gt;When code generation becomes cheap, the value of a programming language
 increasingly depends on how quickly and reliably it can tell you that your
 code is wrong: &lt;a href=&quot;https://blood-lang.org&quot;&gt;Blood&lt;/a&gt; handles this beautifully.&lt;/p&gt;</description></item>
-<item><title>spiffe.io</title><link>https://volkan.io/projects/spiffe-io/</link><guid isPermaLink="true">https://volkan.io/projects/spiffe-io/</guid><pubDate>Fri, 01 Jan 2027 14:07:00 -0800</pubDate><description></description></item>
-<item><title>SPIKE Go SDK</title><link>https://volkan.io/projects/spike-go-sdk/</link><guid isPermaLink="true">https://volkan.io/projects/spike-go-sdk/</guid><pubDate>Fri, 01 Jan 2027 14:06:00 -0800</pubDate><description>&lt;p&gt;The Go SDK of &lt;a href=&quot;https://spike.ist&quot;&gt;SPIKE&lt;/a&gt;, that enables you to programmatically
+<item><title>spiffe.io</title><link>https://volkan.io/projects/spiffe-io/</link><guid isPermaLink="true">https://volkan.io/projects/spiffe-io/</guid><pubDate>Fri, 01 Jan 2027 14:07:00 -0800</pubDate><category>SPIFFE</category><description></description></item>
+<item><title>SPIKE Go SDK</title><link>https://volkan.io/projects/spike-go-sdk/</link><guid isPermaLink="true">https://volkan.io/projects/spike-go-sdk/</guid><pubDate>Fri, 01 Jan 2027 14:06:00 -0800</pubDate><category>SPIFFE</category><category>security</category><description>&lt;p&gt;The Go SDK of &lt;a href=&quot;https://spike.ist&quot;&gt;SPIKE&lt;/a&gt;, that enables you to programmatically
 interact with it.&lt;/p&gt;</description></item>
-<item><title>blood: The AI-Friendly Programming Language</title><link>https://volkan.io/posts/blood-the-ai-friendly-programming-language/</link><guid isPermaLink="true">https://volkan.io/posts/blood-the-ai-friendly-programming-language/</guid><pubDate>Thu, 31 Dec 2026 19:19:00 -0800</pubDate><description>&lt;h2&gt;Blood&lt;/h2&gt;
+<item><title>blood: The AI-Friendly Programming Language</title><link>https://volkan.io/posts/blood-the-ai-friendly-programming-language/</link><guid isPermaLink="true">https://volkan.io/posts/blood-the-ai-friendly-programming-language/</guid><pubDate>Thu, 31 Dec 2026 19:19:00 -0800</pubDate><category>AI development</category><category>blood</category><description>&lt;h2&gt;Blood&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&quot;https://blood-lang.org&quot;&gt;Blood&lt;/a&gt; is a programming language created by &lt;a href=&quot;https://github.com/anomalycohttps://github.com/anomalyco&quot;&gt;Anomaly&lt;/a&gt;, the team behind &lt;a href=&quot;https://opencode.ai&quot;&gt;OpenCode&lt;/a&gt;. It has roughly similar flavor to &lt;a href=&quot;https://rust-lang.org&quot;&gt;Rust&lt;/a&gt; and &lt;a href=&quot;https://ziglang.org&quot;&gt;Zig&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Blood compiles to native code and &lt;a href=&quot;https://webassembly.org&quot;&gt;WebAssembly&lt;/a&gt;; it can manage memory
 &lt;strong&gt;without a garbage collector&lt;/strong&gt;, which is a biggie when you want real time,
@@ -109,18 +112,18 @@ for humans too: It&#39;s overall &lt;strong&gt;clearer&lt;/strong&gt;.&lt;/p&gt;
 designed for agentic development is genuinely interesting.&lt;/p&gt;
 &lt;p&gt;I&#39;m really excited to play with it.&lt;/p&gt;
 &lt;p&gt;I&#39;ll share more.&lt;/p&gt;</description></item>
-<item><title>ctx</title><link>https://volkan.io/projects/ctx/</link><guid isPermaLink="true">https://volkan.io/projects/ctx/</guid><pubDate>Thu, 31 Dec 2026 18:43:00 -0800</pubDate><description>&lt;p&gt;&lt;code&gt;ctx&lt;/code&gt; is a single-binary, local-first, convergent memory system for humans and machines.&lt;/p&gt;
+<item><title>ctx</title><link>https://volkan.io/projects/ctx/</link><guid isPermaLink="true">https://volkan.io/projects/ctx/</guid><pubDate>Thu, 31 Dec 2026 18:43:00 -0800</pubDate><category>AI development</category><description>&lt;p&gt;&lt;code&gt;ctx&lt;/code&gt; is a single-binary, local-first, convergent memory system for humans and machines.&lt;/p&gt;
 &lt;p&gt;Although I don&#39;t actively contribute to the &lt;code&gt;ctx&lt;/code&gt; codebase, we discuss a lot
 of ideas with the core team, and I share my observations and thoughts
 &lt;a href=&quot;https://ctx.ist/blog&quot;&gt;on the &lt;code&gt;ctx&lt;/code&gt; blog&lt;/a&gt;, too.&lt;/p&gt;</description></item>
-<item><title>volkan.io</title><link>https://volkan.io/projects/volkan-io/</link><guid isPermaLink="true">https://volkan.io/projects/volkan-io/</guid><pubDate>Thu, 31 Dec 2026 18:38:00 -0800</pubDate><description>&lt;p&gt;This very website. The entire publishing pipeline is managed by
+<item><title>volkan.io</title><link>https://volkan.io/projects/volkan-io/</link><guid isPermaLink="true">https://volkan.io/projects/volkan-io/</guid><pubDate>Thu, 31 Dec 2026 18:38:00 -0800</pubDate><category>tosbik</category><description>&lt;p&gt;This very website. The entire publishing pipeline is managed by
 &lt;a href=&quot;https://tosbik.io&quot;&gt;&lt;strong&gt;&lt;code&gt;tosbik&lt;/code&gt;&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2026-12-31-180445/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-180445/</guid><pubDate>Thu, 31 Dec 2026 18:04:45 -0800</pubDate><description>&lt;p&gt;&lt;a href=&quot;https://canirun.ai/&quot;&gt;&lt;strong&gt;Can I Run AI Locally&lt;/strong&gt;&lt;/a&gt; ranks the open models that
+<item><link>https://volkan.io/thoughts/2026-12-31-180445/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-180445/</guid><pubDate>Thu, 31 Dec 2026 18:04:45 -0800</pubDate><category>AI development</category><description>&lt;p&gt;&lt;a href=&quot;https://canirun.ai/&quot;&gt;&lt;strong&gt;Can I Run AI Locally&lt;/strong&gt;&lt;/a&gt; ranks the open models that
 your machine can run reliably.&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2026-12-31-180229/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-180229/</guid><pubDate>Thu, 31 Dec 2026 18:02:29 -0800</pubDate><description>&lt;p&gt;Creating content is easier than ever.&lt;/p&gt;
+<item><link>https://volkan.io/thoughts/2026-12-31-180229/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-180229/</guid><pubDate>Thu, 31 Dec 2026 18:02:29 -0800</pubDate><category>hot takes</category><description>&lt;p&gt;Creating content is easier than ever.&lt;/p&gt;
 &lt;p&gt;So, what you create, the quality, and the &amp;quot;&lt;strong&gt;human nature&lt;/strong&gt;&amp;quot; of what you create matter more than ever.&lt;/p&gt;
 &lt;p&gt;Find your humanity.&lt;/p&gt;</description></item>
-<item><title>SPIKE</title><link>https://volkan.io/projects/spike-keep-your-secrets-secret/</link><guid isPermaLink="true">https://volkan.io/projects/spike-keep-your-secrets-secret/</guid><pubDate>Thu, 31 Dec 2026 16:26:00 -0800</pubDate><description>&lt;h2&gt;SPIKE&lt;/h2&gt;
+<item><title>SPIKE</title><link>https://volkan.io/projects/spike-keep-your-secrets-secret/</link><guid isPermaLink="true">https://volkan.io/projects/spike-keep-your-secrets-secret/</guid><pubDate>Thu, 31 Dec 2026 16:26:00 -0800</pubDate><category>SPIFFE</category><category>secret management</category><category>security</category><description>&lt;h2&gt;SPIKE&lt;/h2&gt;
 &lt;p&gt;SPIKE (&lt;code&gt;*&lt;/code&gt;) helps DevOps, SREs, and SysAdmins manage secrets across distributed
 systems with confidence. Literally helps teams &lt;code&gt;#sleepmore&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;I&#39;ve created &lt;strong&gt;SPIKE&lt;/strong&gt; because there was a need for a
@@ -128,9 +131,9 @@ systems with confidence. Literally helps teams &lt;code&gt;#sleepmore&lt;/code&g
 require a team of ten DevOps engineers to maintain: Simple, effective,
 has everything a secrets manager needs, and nothing it doesn&#39;t.&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;*&lt;/code&gt;: Secure Production Identity for Key Encryption&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2026-12-31-105521/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-105521/</guid><pubDate>Thu, 31 Dec 2026 10:55:21 -0800</pubDate><description>&lt;p&gt;&lt;strong&gt;I have big plans :D&lt;/strong&gt;.&lt;/p&gt;
+<item><link>https://volkan.io/thoughts/2026-12-31-105521/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-105521/</guid><pubDate>Thu, 31 Dec 2026 10:55:21 -0800</pubDate><category>tosbik</category><description>&lt;p&gt;&lt;strong&gt;I have big plans :D&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://volkan.io/images/meme-big-plans-img-0736-79c9def7.jpg&quot; alt=&quot;I have big plans&quot; /&gt;&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2026-12-31-080154/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-080154/</guid><pubDate>Thu, 31 Dec 2026 08:01:54 -0800</pubDate><description>&lt;p&gt;The idea is n-fold:&lt;/p&gt;
+<item><link>https://volkan.io/thoughts/2026-12-31-080154/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-080154/</guid><pubDate>Thu, 31 Dec 2026 08:01:54 -0800</pubDate><category>tosbik</category><category>hot takes</category><description>&lt;p&gt;The idea is n-fold:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;make sharing as seamless as it gets. I share, and it&#39;s published.&lt;/li&gt;
 &lt;li&gt;twitter, facebook, instosh all serve the benefit of others, this is a place where &amp;quot;I&amp;quot; share, what I share, when I share, anywhere.&lt;/li&gt;
@@ -138,16 +141,16 @@ has everything a secrets manager needs, and nothing it doesn&#39;t.&lt;/p&gt;
 &lt;/ul&gt;
 &lt;p&gt;It&#39;s a twist, and more people should twist in that direction.&lt;/p&gt;
 &lt;p&gt;Social media is a dead dumpster fire that makes you addicted and brain-dead, without you even realizing it.&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2026-12-31-074030/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-074030/</guid><pubDate>Thu, 31 Dec 2026 07:40:30 -0800</pubDate><description>&lt;p&gt;I&#39;m doing something new and different with &lt;a href=&quot;https://volkan.io&quot;&gt;volkan.io&lt;/a&gt;.&lt;/p&gt;
+<item><link>https://volkan.io/thoughts/2026-12-31-074030/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-31-074030/</guid><pubDate>Thu, 31 Dec 2026 07:40:30 -0800</pubDate><category>tosbik</category><description>&lt;p&gt;I&#39;m doing something new and different with &lt;a href=&quot;https://volkan.io&quot;&gt;volkan.io&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;It may look like a good old blog, but it&#39;s different.&lt;/p&gt;
 &lt;p&gt;Will share more.&lt;/p&gt;</description></item>
-<item><link>https://volkan.io/thoughts/2026-12-30-223931/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-30-223931/</guid><pubDate>Wed, 30 Dec 2026 22:39:31 -0800</pubDate><description>&lt;p&gt;You tried something. It failed. You discovered an edge case. You reconsidered an abstraction. You went for a walk, realized you were being an idiot, came back and deleted 400 lines of code.&lt;/p&gt;
+<item><link>https://volkan.io/thoughts/2026-12-30-223931/</link><guid isPermaLink="true">https://volkan.io/thoughts/2026-12-30-223931/</guid><pubDate>Wed, 30 Dec 2026 22:39:31 -0800</pubDate><category>AI development</category><category>research</category><category>hot takes</category><description>&lt;p&gt;You tried something. It failed. You discovered an edge case. You reconsidered an abstraction. You went for a walk, realized you were being an idiot, came back and deleted 400 lines of code.&lt;/p&gt;
 &lt;p&gt;All of that accumulated into an intuition about the system.&lt;/p&gt;
 &lt;p&gt;With agentic development, you can acquire the resulting implementation without acquiring any of that intuition.&lt;/p&gt;
-&lt;p&gt;Apparently, we&#39;ve had the very same problem forty years ago:&lt;/p&gt;
+&lt;p&gt;Apparently, we had the very same problem forty years ago:&lt;/p&gt;
 &lt;p&gt;Programming as Theory of Building »
 &lt;a href=&quot;https://pages.cs.wisc.edu/~remzi/Naur.pdf&quot;&gt;https://pages.cs.wisc.edu/~remzi/Naur.pdf&lt;/a&gt;&lt;/p&gt;</description></item>
-<item><title>Every Saga Has a Beginning</title><link>https://volkan.io/posts/how-a-save-becomes-a-page/</link><guid isPermaLink="true">https://volkan.io/posts/how-a-save-becomes-a-page/</guid><pubDate>Wed, 30 Dec 2026 09:00:00 -0800</pubDate><description>&lt;p&gt;Everything started with me &lt;strong&gt;yelling into the cloud&lt;/strong&gt; on LinkedIn.&lt;/p&gt;
+<item><title>Every Saga Has a Beginning</title><link>https://volkan.io/posts/how-a-save-becomes-a-page/</link><guid isPermaLink="true">https://volkan.io/posts/how-a-save-becomes-a-page/</guid><pubDate>Wed, 30 Dec 2026 09:00:00 -0800</pubDate><category>tosbik</category><description>&lt;p&gt;Everything started with me &lt;strong&gt;yelling into the cloud&lt;/strong&gt; on LinkedIn.&lt;/p&gt;
 &lt;p&gt;Here&#39;s my LinkedIn post:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;I&#39;m cooking something new for &lt;a href=&quot;https://volkan.io/&quot;&gt;https://volkan.io/&lt;/a&gt; in &lt;code&gt;blood&lt;/code&gt;
