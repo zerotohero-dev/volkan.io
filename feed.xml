@@ -3,6 +3,60 @@
 <title>volkan.io</title><link>https://volkan.io/</link>
 <description>Posts, Thoughts and Projects by Volkan Özçelik.</description><language>en</language>
 <atom:link href="https://volkan.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>ngrok versus Tailscale</title><link>https://volkan.io/posts/ngrok-versus-tailscale/</link><guid isPermaLink="true">https://volkan.io/posts/ngrok-versus-tailscale/</guid><pubDate>Sat, 02 Jan 2027 00:22:00 -0800</pubDate><category>productivity</category><category>Tailscale</category><category>devops</category><description>&lt;h2&gt;The Difference&lt;/h2&gt;
+&lt;p&gt;I use both &lt;a href=&quot;https://ngrok.com/&quot;&gt;&lt;code&gt;ngrok&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://tailscale.com/&quot;&gt;Tailscale&lt;/a&gt; to establish connectivity to my devices from the outside world, but they serve different purposes.&lt;/p&gt;
+&lt;p&gt;The fundamental difference is that &lt;code&gt;ngrok&lt;/code&gt; makes a local service accessible from
+elsewhere, whereas &lt;strong&gt;Tailscale&lt;/strong&gt; makes geographically distributd machines behave
+as though they are on the same private network.&lt;/p&gt;
+&lt;p&gt;If you squint hard enough, &lt;code&gt;ngrok&lt;/code&gt; is a reverse proxy, while Tailscale is a
+zero-configuration, &lt;a href=&quot;https://www.wireguard.com/&quot;&gt;WireGuard&lt;/a&gt;-based virtual private LAN.&lt;/p&gt;
+&lt;h2&gt;The Magic&lt;/h2&gt;
+&lt;p&gt;Tailscale handles NAT traversal automatically and attempts to establish direct
+peer-to-peer connections. If that fails, it falls back to encrypted relayed connections.&lt;/p&gt;
+&lt;p&gt;With &lt;code&gt;ngrok&lt;/code&gt;, traffic traverses ngrok&#39;s infrastructure. With Tailscale, when a
+direct connection succeeds, traffic flows between your devices directly.
+Which means:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;More responsive interactive &lt;code&gt;ssh&lt;/code&gt; sessions,&lt;/li&gt;
+&lt;li&gt;Faster &lt;code&gt;scp&lt;/code&gt; and &lt;code&gt;rsync&lt;/code&gt; transfers,&lt;/li&gt;
+&lt;li&gt;Better performance for remote development,&lt;/li&gt;
+&lt;li&gt;And less overhead when transferring large files.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The user experience is smooth as butter. From the initial setup to connecting
+to your devices, everything simply works.&lt;/p&gt;
+&lt;p&gt;Also, with Tailscale, I don&#39;t have to create individual tunnels manually.
+Since I spin up experimental services frequently, that&#39;s a meaningful
+quality-of-life improvement for me.&lt;/p&gt;
+&lt;p&gt;Next, I&#39;m planning to add Tailscale to my &lt;a href=&quot;https://www.synology.com/en-us&quot;&gt;Synology NAS&lt;/a&gt;, which
+will allow me private and secure remote access to:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;SMB file shares,&lt;/li&gt;
+&lt;li&gt;NAS administration,&lt;/li&gt;
+&lt;li&gt;Personal backups,&lt;/li&gt;
+&lt;li&gt;Media libraries,&lt;/li&gt;
+&lt;li&gt;And Other services running on the NAS.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;There Are Places Where &lt;code&gt;ngrok&lt;/code&gt; Is Still More Convenient&lt;/h2&gt;
+&lt;p&gt;For the following use cases, &lt;code&gt;ngrok&lt;/code&gt; is still a much more straightforward option
+than Tailscale. After all, each tool has its own advantage.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Share a locally developed application with someone,&lt;/li&gt;
+&lt;li&gt;Receive GitHub, Stripe or other third-party webhooks,&lt;/li&gt;
+&lt;li&gt;Access personal applications from machines where you cannot install software,&lt;/li&gt;
+&lt;li&gt;Use custom public domains,&lt;/li&gt;
+&lt;li&gt;Inspect, debug and replay HTTP requests,&lt;/li&gt;
+&lt;li&gt;Apply authentication at a public-facing gateway.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Tailscale does have a competing feature called &lt;strong&gt;Funnel&lt;/strong&gt;, which exposes local services to the public internet:&lt;/p&gt;
+&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-bash&quot;&gt;tailscale funnel 3000
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;However, &lt;a href=&quot;https://tailscale.com/docs/features/tailscale-funnel&quot;&gt;Funnel&lt;/a&gt; has restrictions around domain names, supported public
+ports, and bandwidth. So I don&#39;t see it as a complete replacement for a paid
+&lt;code&gt;ngrok&lt;/code&gt; subscription.&lt;/p&gt;
+&lt;h2&gt;Setup&lt;/h2&gt;
+&lt;p&gt;It takes less than five minutes to get a basic two-machine setup up and running.&lt;/p&gt;
+&lt;p&gt;And I can even &lt;code&gt;ssh&lt;/code&gt; into my Windows machines.&lt;/p&gt;
+&lt;p&gt;Overall, I&#39;m very satisfied with the experience so far.&lt;/p&gt;</description></item>
 <item><link>https://volkan.io/thoughts/2027-01-02-001454/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-02-001454/</guid><pubDate>Sat, 02 Jan 2027 00:14:54 -0800</pubDate><category>AI development</category><category>productivity</category><category>Tailscale</category><description>&lt;p&gt;&lt;a href=&quot;https://tailscale.com&quot;&gt;&lt;strong&gt;Tailscale&lt;/strong&gt;&lt;/a&gt; creates a secure shared network across
 multiple devices; I can drag and drop files as if they are on my local network,
 and I can &lt;code&gt;ssh&lt;/code&gt; into my desktop from my mobile phone and check how my agents

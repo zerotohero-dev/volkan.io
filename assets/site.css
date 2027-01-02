@@ -131,6 +131,9 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .prose code, .prose pre { font-family: var(--mono); font-size: .875em; }
 .prose pre { overflow-x: auto; padding: 1rem; background: var(--wash); border: 1px solid var(--code-line); border-bottom-color: var(--code-edge); border-radius: 4px; line-height: 1.5; }
 .prose pre code { font-size: 1em; }
+/* Code within a sentence has the surface of a code block. Its space above and below moves no line, and each part of a wrapped one has its own corners. */
+:is(.prose, .thought) :not(pre) > code { padding: .1em .3em; background: var(--wash); border-radius: .25em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+a:is(:hover, :focus-visible) code { background: none; }
 /* A table from Markdown. One that is too wide scrolls in its own box, also with the keyboard. The box is a little wider than the text, so it cuts nothing off a link under the pointer. */
 .table { overflow-x: auto; overflow-wrap: break-word; margin-inline: -.25rem; padding-inline: .25rem; }
 .table table { border-collapse: collapse; line-height: 1.5; }
