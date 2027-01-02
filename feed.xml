@@ -3,6 +3,17 @@
 <title>volkan.io</title><link>https://volkan.io/</link>
 <description>Posts, Thoughts and Projects by Volkan Özçelik.</description><language>en</language>
 <atom:link href="https://volkan.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><link>https://volkan.io/thoughts/2027-01-01-173341/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-173341/</guid><pubDate>Fri, 01 Jan 2027 17:33:41 -0800</pubDate><description>&lt;h3&gt;MacZones: Window Management Perfection 🤌&lt;/h3&gt;
+&lt;p&gt;I&#39;ve tried a lot of Desktop Window Managers so far, including
+&lt;a href=&quot;https://github.com/asmvik/yabai&quot;&gt;yabai&lt;/a&gt;, which is great. But I needed something
+that felt similar to Windows&#39; &lt;a href=&quot;https://learn.microsoft.com/en-us/windows/powertoys/fancyzones&quot;&gt;&lt;strong&gt;FancyZones&lt;/strong&gt;&lt;/a&gt;, so I won&#39;t switch mental models while switching
+between operating systems.&lt;/p&gt;
+&lt;p&gt;For some context, I use a Windows box over RDP to reduce the load on
+my machine because my Mac runs tens of agents, containers, and a lot of work
+streams and jobs at any given time; so social media, emails, any field research
+is often delegated to the Windows machine.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://maczones.app&quot;&gt;Maczones&lt;/a&gt; works flawlessly, is dead easy to configure,
+doesn&#39;t require me to learn any keyboard kung fu, and it &amp;quot;&lt;em&gt;just works&lt;/em&gt;&amp;quot;.&lt;/p&gt;</description></item>
 <item><title>Cloudflare HTTP 522 With CNAME Records</title><link>https://volkan.io/posts/cloudflare-http-522-with-cname-records/</link><guid isPermaLink="true">https://volkan.io/posts/cloudflare-http-522-with-cname-records/</guid><pubDate>Fri, 01 Jan 2027 15:14:00 -0800</pubDate><description>&lt;h2&gt;The Issue&lt;/h2&gt;
 &lt;p&gt;When setting up your DNS records with Cloudflare Pages, &lt;strong&gt;Cloudflare Pages
 needs to know that it should serve your custom domains&lt;/strong&gt;
