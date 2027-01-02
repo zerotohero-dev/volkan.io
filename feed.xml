@@ -98,6 +98,27 @@ func NewMonth(m uint8) (Month, error) {
 
     return Month(m), nil
 }
+
+type FS interface {
+    WriteFile(path string, body []byte) error
+}
+
+type Clock interface {
+    Now() time.Time
+}
+
+func SaveNote(
+    fs FS,
+    clock Clock,
+    path string,
+    body []byte,
+) (uint64, error) {
+    if err := fs.WriteFile(path, body); err != nil {
+        return 0, err
+    }
+
+    return uint64(clock.Now().UnixMilli()), nil
+}
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;becomes this:&lt;/p&gt;
 &lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-blood&quot;&gt;type Month = u8 where self &amp;gt;= 1 &amp;amp;&amp;amp; self &amp;lt;= 12
@@ -106,8 +127,12 @@ fn save_note(path: str, body: [u8]) -&amp;gt; u64
     needs { std.sys.Fs, std.sys.Clock }
     fails { std.sys.IoError }
 &lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;which is immediately useful both for the agent traversing the code and also
-the compiler validating the code.&lt;/p&gt;
+&lt;p&gt;It&#39;s much more expressive, but more importantly, the &lt;strong&gt;needs&lt;/strong&gt; and &lt;strong&gt;fails&lt;/strong&gt;
+declarations explicitly define behavior. The function must state what
+it needs and how it fails.&lt;/p&gt;
+&lt;p&gt;It&#39;s good for the human because it&#39;s easier to read and follow with fewer
+mental jumps around the code. And it&#39;s also immediately useful for the agent
+&lt;strong&gt;traversing&lt;/strong&gt; the code, and for the compiler &lt;strong&gt;validating&lt;/strong&gt; the code.&lt;/p&gt;
 &lt;p&gt;You immediately know what external dependencies the function has and how it can
 fail. The compiler &lt;strong&gt;enforces&lt;/strong&gt; those declarations. Additionally, since the agent
 also sees the dependencies, it can substitute a simulated filesystem and a

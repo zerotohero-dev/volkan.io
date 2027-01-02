@@ -46,6 +46,27 @@ func NewMonth(m uint8) (Month, error) {
 
     return Month(m), nil
 }
+
+type FS interface {
+    WriteFile(path string, body []byte) error
+}
+
+type Clock interface {
+    Now() time.Time
+}
+
+func SaveNote(
+    fs FS,
+    clock Clock,
+    path string,
+    body []byte,
+) (uint64, error) {
+    if err := fs.WriteFile(path, body); err != nil {
+        return 0, err
+    }
+
+    return uint64(clock.Now().UnixMilli()), nil
+}
 </code></pre>
 <p>becomes this:</p>
 <pre tabindex="0" role="region" aria-label="Code sample"><code class="language-blood">type Month = u8 where self &gt;= 1 &amp;&amp; self &lt;= 12
@@ -54,8 +75,12 @@ fn save_note(path: str, body: [u8]) -&gt; u64
     needs { std.sys.Fs, std.sys.Clock }
     fails { std.sys.IoError }
 </code></pre>
-<p>which is immediately useful both for the agent traversing the code and also
-the compiler validating the code.</p>
+<p>It's much more expressive, but more importantly, the <strong>needs</strong> and <strong>fails</strong>
+declarations explicitly define behavior. The function must state what
+it needs and how it fails.</p>
+<p>It's good for the human because it's easier to read and follow with fewer
+mental jumps around the code. And it's also immediately useful for the agent
+<strong>traversing</strong> the code, and for the compiler <strong>validating</strong> the code.</p>
 <p>You immediately know what external dependencies the function has and how it can
 fail. The compiler <strong>enforces</strong> those declarations. Additionally, since the agent
 also sees the dependencies, it can substitute a simulated filesystem and a
