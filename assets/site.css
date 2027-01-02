@@ -41,7 +41,7 @@ a:not(h1 a, h2 a, h3 a) { -webkit-box-decoration-break: clone; }
 /* Less in running text, so a bracket next to a link stays readable. */
 :is(.prose, .said, .thought .body) a { --room: .11em; }
 a:not(.button, .name):is(:hover, :focus-visible) { box-shadow: calc(.05em - var(--room)) 0 0 .05em var(--accent), calc(var(--room) - .05em) 0 0 .05em var(--accent); }
-a:focus-visible, input:focus-visible, pre:focus-visible { outline: 3px solid var(--hit); outline-offset: 2px; }
+a:focus-visible, input:focus-visible, pre:focus-visible, .table:focus-visible { outline: 3px solid var(--hit); outline-offset: 2px; }
 a:not(.button):focus-visible { outline-offset: calc(var(--room) + 2px); }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; -webkit-user-select: none; user-select: none; } /* What nobody sees is not copied either. */
 .skip { position: absolute; left: -999px; }
@@ -130,6 +130,15 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .prose code, .prose pre { font-family: var(--mono); font-size: .875em; }
 .prose pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); line-height: 1.5; }
 .prose pre code { font-size: 1em; }
+/* A table from Markdown. One that is too wide scrolls in its own box, also with the keyboard. The box is a little wider than the text, so it cuts nothing off a link under the pointer. */
+.table { overflow-x: auto; overflow-wrap: break-word; margin-inline: -.25rem; padding-inline: .25rem; }
+.table table { border-collapse: collapse; line-height: 1.5; }
+.table :is(th, td) { padding: .5rem 1.5rem .5rem 0; border-bottom: 1px solid var(--line); text-align: start; vertical-align: baseline; }
+.table tr > :last-child { padding-right: 0; }
+.table th { border-bottom-color: var(--rim); font: 700 .9375rem/1.5 var(--label); vertical-align: bottom; }
+.table .right { text-align: end; }
+.table .center { text-align: center; }
+@media (max-width: 40rem) { .table table { font-size: .9375em; } .table :is(th, td) { padding-right: 1rem; } }
 /* Pictures in Thoughts and Posts: never wider than the text, never taller than the window. */
 .body img:not(.portrait) { display: block; max-width: 100%; max-height: 90vh; width: auto; height: auto; border-radius: .5rem; }
 .pager { display: flex; flex-wrap: wrap; gap: .25rem 2rem; }
@@ -204,7 +213,7 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 @media print { .top nav, .mode, .note, .foot, .skip { display: none; } body { background: #fff; color: #000; } }
 
 /* Added for the editor trial: a Thought written in Markdown can hold several paragraphs or a list. */
-.thought .body > :is(p, ul, ol, blockquote, pre, h3) + * { margin-top: .75rem; }
+.thought .body > :is(p, ul, ol, blockquote, pre, h3, .table) + * { margin-top: .75rem; }
 .thought .body > :is(ul, ol, blockquote):not(.topics) { font-size: 1.1875rem; line-height: 1.55; }
 .thought .body > :is(ul, ol):not(.topics) { margin-bottom: 0; padding-left: 1.5rem; }
 .thought .body > ul:not(.topics) { list-style: disc; }
