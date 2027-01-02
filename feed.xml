@@ -46,7 +46,7 @@ handle the incoming HTTP &lt;code&gt;Host&lt;/code&gt; header.&lt;/p&gt;
 behind &lt;a href=&quot;https://volkan.io&quot;&gt;volkan.io&lt;/a&gt;. Stay tuned.&lt;/p&gt;</description></item>
 <item><link>https://volkan.io/thoughts/2027-01-01-142148/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-142148/</guid><pubDate>Fri, 01 Jan 2027 14:21:48 -0800</pubDate><description>&lt;p&gt;When code generation becomes cheap, the value of a programming language
 increasingly depends on how quickly and reliably it can tell you that your
-code is wrong: &lt;a href=&quot;https://blog-lang.org&quot;&gt;Blood&lt;/a&gt; handles this beautifully.&lt;/p&gt;</description></item>
+code is wrong: &lt;a href=&quot;https://blood-lang.org&quot;&gt;Blood&lt;/a&gt; handles this beautifully.&lt;/p&gt;</description></item>
 <item><title>spiffe.io</title><link>https://volkan.io/projects/spiffe-io/</link><guid isPermaLink="true">https://volkan.io/projects/spiffe-io/</guid><pubDate>Fri, 01 Jan 2027 14:07:00 -0800</pubDate><description></description></item>
 <item><title>SPIKE Go SDK</title><link>https://volkan.io/projects/spike-go-sdk/</link><guid isPermaLink="true">https://volkan.io/projects/spike-go-sdk/</guid><pubDate>Fri, 01 Jan 2027 14:06:00 -0800</pubDate><description>&lt;p&gt;The Go SDK of &lt;a href=&quot;https://spike.ist&quot;&gt;SPIKE&lt;/a&gt;, that enables you to programmatically
 interact with it.&lt;/p&gt;</description></item>
