@@ -167,8 +167,10 @@ h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .recur svg { width: auto; height: 1.35em; vertical-align: -.33em; fill: currentColor; }
 .recur .turtle { margin-inline: .12em .06em; }
 .recur .bolt { margin-inline: -.16em; }
+.recur.long { flex: 0 1 50%; } /* One of the author's own, with more than one line. */
+.recur.long span { white-space: normal; }
 /* Without text, the copyright line is not there at all. */
-.foot .rights { min-width: 0; max-width: none; font: .875rem/1.6 var(--label); color: var(--quiet); text-wrap: pretty; }
+.foot .rights { margin-left: auto; min-width: 0; max-width: none; font: .875rem/1.6 var(--label); color: var(--quiet); text-wrap: pretty; }
 .rights { text-align: right; }
 .when { display: block; font: .8125rem/1.5 var(--label); color: var(--quiet); }
 
