@@ -81,15 +81,19 @@ code is wrong: &lt;a href=&quot;https://blood-lang.org&quot;&gt;Blood&lt;/a&gt; 
 <item><title>SPIKE Go SDK</title><link>https://volkan.io/projects/spike-go-sdk/</link><guid isPermaLink="true">https://volkan.io/projects/spike-go-sdk/</guid><pubDate>Fri, 01 Jan 2027 14:06:00 -0800</pubDate><category>SPIFFE</category><category>security</category><description>&lt;p&gt;The Go SDK of &lt;a href=&quot;https://spike.ist&quot;&gt;SPIKE&lt;/a&gt;, that enables you to programmatically
 interact with it.&lt;/p&gt;</description></item>
 <item><title>blood: The AI-Friendly Programming Language</title><link>https://volkan.io/posts/blood-the-ai-friendly-programming-language/</link><guid isPermaLink="true">https://volkan.io/posts/blood-the-ai-friendly-programming-language/</guid><pubDate>Thu, 31 Dec 2026 19:19:00 -0800</pubDate><category>AI development</category><category>blood</category><description>&lt;h2&gt;Blood&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;https://blood-lang.org&quot;&gt;Blood&lt;/a&gt; is a programming language created by &lt;a href=&quot;https://github.com/anomalycohttps://github.com/anomalyco&quot;&gt;Anomaly&lt;/a&gt;, the team behind &lt;a href=&quot;https://opencode.ai&quot;&gt;OpenCode&lt;/a&gt;. It has roughly similar flavor to &lt;a href=&quot;https://rust-lang.org&quot;&gt;Rust&lt;/a&gt; and &lt;a href=&quot;https://ziglang.org&quot;&gt;Zig&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://blood-lang.org&quot;&gt;&lt;strong&gt;Blood&lt;/strong&gt;&lt;/a&gt; is a programming language created by &lt;a href=&quot;https://github.com/anomalycohttps://github.com/anomalyco&quot;&gt;Anomaly&lt;/a&gt;, the
+team behind &lt;a href=&quot;https://opencode.ai&quot;&gt;OpenCode&lt;/a&gt;. It has roughly similar flavor to &lt;a href=&quot;https://rust-lang.org&quot;&gt;Rust&lt;/a&gt;
+and &lt;a href=&quot;https://ziglang.org&quot;&gt;Zig&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Blood compiles to native code and &lt;a href=&quot;https://webassembly.org&quot;&gt;WebAssembly&lt;/a&gt;; it can manage memory
-&lt;strong&gt;without a garbage collector&lt;/strong&gt;, which is a biggie when you want real time,
+&lt;strong&gt;without a garbage collector&lt;/strong&gt;, which is a biggie when you want real-time,
 responsive, and performant apps.&lt;/p&gt;
 &lt;p&gt;Blood&#39;s compiler is also written in Blood.&lt;/p&gt;
 &lt;h2&gt;Why the Hype&lt;/h2&gt;
 &lt;p&gt;One thing Blood does differently is making assumptions explicit and enforceable.&lt;/p&gt;
 &lt;p&gt;So this&lt;/p&gt;
-&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-go&quot;&gt;type Month uint8
+&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-go&quot;&gt;// Go
+
+type Month uint8
 
 func NewMonth(m uint8) (Month, error) {
     if m &amp;lt; 1 || m &amp;gt; 12 {
@@ -121,7 +125,9 @@ func SaveNote(
 }
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;becomes this:&lt;/p&gt;
-&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-blood&quot;&gt;type Month = u8 where self &amp;gt;= 1 &amp;amp;&amp;amp; self &amp;lt;= 12
+&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-blood&quot;&gt;// Blood
+
+type Month = u8 where self &amp;gt;= 1 &amp;amp;&amp;amp; self &amp;lt;= 12
 
 fn save_note(path: str, body: [u8]) -&amp;gt; u64
     needs { std.sys.Fs, std.sys.Clock }

@@ -29,15 +29,19 @@
 <article><div class="row lead"><div class="meta"><time datetime="2026-12-31T19:19:00-08:00">31 Dec 2026</time><span class="kind">Post</span></div><div class="body"><h1>blood: The AI-Friendly Programming Language</h1></div></div>
 <div class="row"><div class="meta"></div><div class="body prose">
 <h2>Blood</h2>
-<p><a href="https://blood-lang.org">Blood</a> is a programming language created by <a href="https://github.com/anomalycohttps://github.com/anomalyco">Anomaly</a>, the team behind <a href="https://opencode.ai">OpenCode</a>. It has roughly similar flavor to <a href="https://rust-lang.org">Rust</a> and <a href="https://ziglang.org">Zig</a>.</p>
+<p><a href="https://blood-lang.org"><strong>Blood</strong></a> is a programming language created by <a href="https://github.com/anomalycohttps://github.com/anomalyco">Anomaly</a>, the
+team behind <a href="https://opencode.ai">OpenCode</a>. It has roughly similar flavor to <a href="https://rust-lang.org">Rust</a>
+and <a href="https://ziglang.org">Zig</a>.</p>
 <p>Blood compiles to native code and <a href="https://webassembly.org">WebAssembly</a>; it can manage memory
-<strong>without a garbage collector</strong>, which is a biggie when you want real time,
+<strong>without a garbage collector</strong>, which is a biggie when you want real-time,
 responsive, and performant apps.</p>
 <p>Blood's compiler is also written in Blood.</p>
 <h2>Why the Hype</h2>
 <p>One thing Blood does differently is making assumptions explicit and enforceable.</p>
 <p>So this</p>
-<pre tabindex="0" role="region" aria-label="Code sample"><code class="language-go">type Month uint8
+<pre tabindex="0" role="region" aria-label="Code sample"><code class="language-go">// Go
+
+type Month uint8
 
 func NewMonth(m uint8) (Month, error) {
     if m &lt; 1 || m &gt; 12 {
@@ -69,7 +73,9 @@ func SaveNote(
 }
 </code></pre>
 <p>becomes this:</p>
-<pre tabindex="0" role="region" aria-label="Code sample"><code class="language-blood">type Month = u8 where self &gt;= 1 &amp;&amp; self &lt;= 12
+<pre tabindex="0" role="region" aria-label="Code sample"><code class="language-blood">// Blood
+
+type Month = u8 where self &gt;= 1 &amp;&amp; self &lt;= 12
 
 fn save_note(path: str, body: [u8]) -&gt; u64
     needs { std.sys.Fs, std.sys.Clock }
