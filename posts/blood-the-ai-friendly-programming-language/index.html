@@ -37,10 +37,20 @@ responsive, and performant apps.</p>
 <h2>Why the Hype</h2>
 <p>One thing Blood does differently is making assumptions explicit and enforceable.</p>
 <p>So this</p>
-<pre tabindex="0" role="region" aria-label="Code sample"><code class="language-rust">type Month = u8 where self &gt;= 1 &amp;&amp; self &lt;= 12
+<pre tabindex="0" role="region" aria-label="Code sample"><code class="language-go">type Month uint8
+
+func NewMonth(m uint8) (Month, error) {
+    if m &lt; 1 || m &gt; 12 {
+        return 0, fmt.Errorf(&quot;invalid month: %d&quot;, m)
+    }
+
+    return Month(m), nil
+}
 </code></pre>
 <p>becomes this:</p>
-<pre tabindex="0" role="region" aria-label="Code sample"><code class="language-rust">fn save_note(path: str, body: [u8]) -&gt; u64
+<pre tabindex="0" role="region" aria-label="Code sample"><code class="language-blood">type Month = u8 where self &gt;= 1 &amp;&amp; self &lt;= 12
+
+fn save_note(path: str, body: [u8]) -&gt; u64
     needs { std.sys.Fs, std.sys.Clock }
     fails { std.sys.IoError }
 </code></pre>
@@ -51,7 +61,7 @@ fail. The compiler <strong>enforces</strong> those declarations. Additionally, s
 also sees the dependencies, it can substitute a simulated filesystem and a
 fake clock to test failure scenarios deterministically.</p>
 <p>So, how to test the function is clear the moment you create it.</p>
-<p>Thanks to AI, the code and the documentation are becoming more and more opaque.
+<p>Thanks to AI, the code and the documentation are becoming increasingly opaque.
 The agents are creating their own idioms, semantics, and lingo in the entities
 and in the codebase. So, introducing the information that the agents would
 otherwise bury in hard-to-decipher comments makes the code easier to understand

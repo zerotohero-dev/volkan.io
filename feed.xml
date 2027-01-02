@@ -89,10 +89,20 @@ responsive, and performant apps.&lt;/p&gt;
 &lt;h2&gt;Why the Hype&lt;/h2&gt;
 &lt;p&gt;One thing Blood does differently is making assumptions explicit and enforceable.&lt;/p&gt;
 &lt;p&gt;So this&lt;/p&gt;
-&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-rust&quot;&gt;type Month = u8 where self &amp;gt;= 1 &amp;amp;&amp;amp; self &amp;lt;= 12
+&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-go&quot;&gt;type Month uint8
+
+func NewMonth(m uint8) (Month, error) {
+    if m &amp;lt; 1 || m &amp;gt; 12 {
+        return 0, fmt.Errorf(&amp;quot;invalid month: %d&amp;quot;, m)
+    }
+
+    return Month(m), nil
+}
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;becomes this:&lt;/p&gt;
-&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-rust&quot;&gt;fn save_note(path: str, body: [u8]) -&amp;gt; u64
+&lt;pre tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Code sample&quot;&gt;&lt;code class=&quot;language-blood&quot;&gt;type Month = u8 where self &amp;gt;= 1 &amp;amp;&amp;amp; self &amp;lt;= 12
+
+fn save_note(path: str, body: [u8]) -&amp;gt; u64
     needs { std.sys.Fs, std.sys.Clock }
     fails { std.sys.IoError }
 &lt;/code&gt;&lt;/pre&gt;
@@ -103,7 +113,7 @@ fail. The compiler &lt;strong&gt;enforces&lt;/strong&gt; those declarations. Add
 also sees the dependencies, it can substitute a simulated filesystem and a
 fake clock to test failure scenarios deterministically.&lt;/p&gt;
 &lt;p&gt;So, how to test the function is clear the moment you create it.&lt;/p&gt;
-&lt;p&gt;Thanks to AI, the code and the documentation are becoming more and more opaque.
+&lt;p&gt;Thanks to AI, the code and the documentation are becoming increasingly opaque.
 The agents are creating their own idioms, semantics, and lingo in the entities
 and in the codebase. So, introducing the information that the agents would
 otherwise bury in hard-to-decipher comments makes the code easier to understand
