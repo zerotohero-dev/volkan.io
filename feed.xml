@@ -3,6 +3,19 @@
 <title>volkan.io</title><link>https://volkan.io/</link>
 <description>Posts, Thoughts and Projects by Volkan Özçelik.</description><language>en</language>
 <atom:link href="https://volkan.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><link>https://volkan.io/thoughts/2027-01-01-184841/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-184841/</guid><pubDate>Fri, 01 Jan 2027 18:48:41 -0800</pubDate><description>&lt;h3&gt;No AI Fridays&lt;/h3&gt;
+&lt;p&gt;Since AI compounds my throughput and efficiency, I can afford to have a day
+without AI. That day will be every &lt;strong&gt;Friday&lt;/strong&gt;:&lt;/p&gt;
+&lt;p&gt;On Fridays:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;I will &lt;strong&gt;code like a caveman&lt;/strong&gt;,&lt;/li&gt;
+&lt;li&gt;I will actually &lt;strong&gt;learn something useful&lt;/strong&gt;,&lt;/li&gt;
+&lt;li&gt;If I use AI, that will be to support the above activities, and &lt;strong&gt;not&lt;/strong&gt; to
+spoonfeed me.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I believe that&#39;s actually useful to &lt;strong&gt;maintain&lt;/strong&gt; my &amp;quot;&lt;em&gt;critical thinking&lt;/em&gt;&amp;quot; skills,
+so I can better collaborate with AI.&lt;/p&gt;
+&lt;p&gt;At least that&#39;s the plan &lt;strong&gt;:)&lt;/strong&gt;.&lt;/p&gt;</description></item>
 <item><link>https://volkan.io/thoughts/2027-01-01-173341/</link><guid isPermaLink="true">https://volkan.io/thoughts/2027-01-01-173341/</guid><pubDate>Fri, 01 Jan 2027 17:33:41 -0800</pubDate><description>&lt;h3&gt;MacZones: Window Management Perfection 🤌&lt;/h3&gt;
 &lt;p&gt;I&#39;ve tried a lot of Desktop Window Managers so far, including
 &lt;a href=&quot;https://github.com/asmvik/yabai&quot;&gt;yabai&lt;/a&gt;, which is great. But I needed something

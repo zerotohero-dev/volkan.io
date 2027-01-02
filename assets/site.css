@@ -101,6 +101,7 @@ h1 { font-size: clamp(1.75rem, 1.2rem + 2.4vw, 2.75rem); line-height: 1.14; lett
 .wide .meta { position: relative; }
 .wide .meta::after { content: ""; position: absolute; left: 0; bottom: 0; width: 2rem; height: .2rem; background: var(--accent); }
 .lead h1 + p { margin: 1rem 0 0; max-width: 38rem; }
+h1 .icon { margin-right: .1em; vertical-align: calc(.36em - 16px); } /* Its middle is at the middle of the capitals. */
 h1.label { font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .year { margin: 0; font: 700 1.625rem/1.2 var(--label); }
 
